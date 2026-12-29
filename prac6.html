@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#111827">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="rps.css">
+    <script src="rps.js" defer></script>
+</head>
+<body>
+    <main class="game">
+        <header class="game-header">
+            <p class="eyebrow">A classic showdown</p>
+            <h1>Rock <span class="title-accent">Paper</span> Scissors</h1>
+            <p class="subtitle">Make your move and see if you can beat the computer.</p>
+        </header>
+
+        <section class="scoreboard" aria-label="Score">
+            <div class="score">
+                <span class="score-label">YOU</span>
+                <span class="score-value" id="player-score">0</span>
+            </div>
+            <span class="score-divider" aria-hidden="true">:</span>
+            <div class="score">
+                <span class="score-label">COMPUTER</span>
+                <span class="score-value" id="computer-score">0</span>
+            </div>
+        </section>
+
+        <section class="arena" aria-label="Round choices">
+            <div class="choice-card">
+                <span class="choice-label">YOUR MOVE</span>
+                <span class="choice-icon" id="player-choice" aria-hidden="true">?</span>
+                <span class="choice-name" id="player-choice-name">Waiting</span>
+            </div>
+            <span class="versus" aria-hidden="true">VS</span>
+            <div class="choice-card">
+                <span class="choice-label">COMPUTER'S MOVE</span>
+                <span class="choice-icon" id="computer-choice" aria-hidden="true">?</span>
+                <span class="choice-name" id="computer-choice-name">Waiting</span>
+            </div>
+        </section>
+
+        <p class="game-message" id="game-message" aria-live="polite">Choose your move to start playing.</p>
+
+        <section class="move-picker" aria-label="Choose your move">
+            <button class="move-button" type="button" data-move="rock">
+                <span class="move-icon" aria-hidden="true">✊</span>
+                <span>Rock</span>
+            </button>
+            <button class="move-button" type="button" data-move="paper">
+                <span class="move-icon" aria-hidden="true">✋</span>
+                <span>Paper</span>
+            </button>
+            <button class="move-button" type="button" data-move="scissors">
+                <span class="move-icon" aria-hidden="true">✌️</span>
+                <span>Scissors</span>
+            </button>
+        </section>
+
+        <button class="reset-button" id="reset-button" type="button">Reset score</button>
+    </main>
+</body>
+</html>

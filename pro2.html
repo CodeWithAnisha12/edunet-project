@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>calculator</h1>
+    <pre>
+    Enter first Number
+    <input type="text" id="fnum">
+
+     Enter second Number
+    <input type="text" id="snum">
+
+    <button onclick="add()">Add</button>
+    <button onclick="add()">Sub</button>
+    <button onclick="add()">Multi</button>
+    <button onclick="add()">Div</button>
+    <p id="result"></p>
+    </pre>
+    <script>
+        function add(){
+        let a=document.getElementById("fnum").value;
+        let b=document.getElementById("snum").value;
+        let c=Number(a)+Number(b);
+        document.getElementById("result").
+        innerHTML="Addition of two numbers is :"+c;
+        }
+    
+    </script>
+</body>
+</html>

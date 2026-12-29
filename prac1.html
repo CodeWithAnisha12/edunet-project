@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <Meta name="viewpoint"content="width",intial-scale=1.0>
+        <title>document</title><head>
+            <style>.highlight{
+                background-color: aqua;
+                padding: 10px
+                transform:scale(1.2);
+            }
+            .card{
+                display: inline-block;
+                width: 158px;
+               padding:20px;
+               margin: 20px;
+               background-color: pink;
+               text-align:center;
+               border-radius:10px;
+
+            }
+
+        </style>
+
+
+        </head><h1>hello everyone</h1>
+        <h2>Student Dashboard</h2>
+        <h3>Welcome to students</h3>
+        <body>
+             <div class="container">
+    <h1>My subjects </h1>
+    <div class ="card">HTML</div>
+    <div class ="card">CSS</div>
+    <div class ="card">javascriptL</div>
+    <div class ="card">java</div>
+    <button onclick ="highlightcard()">Highlight subject</button>
+    <h2>My learning Tasks</h2>
+    <ul>
+        <li>learn HTML</li>
+        <li>learn javascript</li>
+        <li>learn CSS</li>
+        <li>Learn javascript</li>
+    </ul>
+    <button onclick="countTask()">count Tasks</button>
+    <p id="taskResult"></p>
+    <!---queryselector()-->
+    <h2>student profile</h2>
+    <p class="profile">student :Anisha</p>
+    <p class="profile">course:full stack Development</p>
+    <button onclick="changeFirstProfile()">change First profile</button>
+    <!--queryselectorAll()-->
+    <h2>Complete Tasks</h2>
+    <p class="task">complete HTML Assignment</p>
+    <p class="task">complete CSS Assignment</p>
+    <p class="task">complete JavaScript</p>
+    </body>
+    <body>
+        <input type="text id"="studentname" placeholder="enter your name"
+    </body>
+    <div>
+        <script>
+            function Showname(){
+                let name=document.getElementByid("message").innerText="Welcome,"+name+"!";
+       
+            }
+            function highlightcard(){
+                let cards =document.getElementsByclassName("card")
+                for(let i=0;i<cards.length;i++){
+                    cards[i].classlist.toggle("highlight");
+                
+
+                }
+            }
+            //3.getElementByTagName()
+            function countTask()
+            let tasks=document.getElementsByTagName("li");
+            document,getElementByid("taskResult").innerHTML="Total Task:"+tasks.length;
+
+            //queryselector()
+function changeFirstProfile(){
+    let Firstprofile=document.queryselector(".profile")
+    Firstprofile.innerText="Student : JavaScript Learner!"
+
+}
+
+//queryselectorAll()
+function completeTasks(){
+    let tasks=document.querySelectorAll(".task")
+    tasks.forEach(function(task){
+        task.classList.toggle("Completed")
+    })
+}
+
+        </script>
+    </div>
+
+   
+    
+
+        
